@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Dict, Optional
 
-GITHUB_RELEASE_URL = "https://api.github.com/repos/DevLabStudy/dinstall/releases/latest"
+GITHUB_RELEASE_URL = "https://api.github.com/repos/DevLabStudy/dinstall-cli/releases/latest"
 USER_AGENT = "dinstall-updater"
 CACHE_TTL_SECONDS = 6 * 3600
 RPM_MANAGED_MARKER = Path(__file__).with_name(".rpm-managed")

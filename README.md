@@ -15,7 +15,7 @@ się przez DNF albo instalując nowszy plik RPM.
 `dinstall --update` weryfikuje sumę przed instalacją przez APT lub wymianą
 AppImage; uruchomienie ze źródeł wymaga `git pull`.
 
-1. AppImage: pobierz z [GitHub Releases](https://github.com/DevLabStudy/dinstall/releases),
+1. AppImage: pobierz z [GitHub Releases](https://github.com/DevLabStudy/dinstall-cli/releases),
    uruchom `chmod +x dinstall-x86_64.AppImage`, a następnie kliknij plik.
    Kreator umożliwia integrację z menu lub pojedyncze uruchomienie portable.
    Tryb portable możesz też wymusić flagą `--portable`; dane trafiają obok
@@ -38,7 +38,7 @@ taga `v*` uruchamia buildy i publikację na GitHub Releases.
 - **v2.0.6** (2026-12-13): Nowoczesny ciemny motyw GTK 3 (`#090d16` / `#131c2e` / `#4ade80`), naprawa wyszukiwarki GUI (katalog, bundle, asynchroniczne `apt-cache search`), ikona czyszczenia pola oraz badge `APT` / `BUNDLE` / `ZAINSTALOWANO`.
 - **v2.0.5** (2026-12-13): Poprawka inicjalizacji i odstępów `Gtk.ListBox` w GTK 3 oraz headless test startu GUI.
 
-Pełna lista zmian znajduje się w pliku [CHANGELOG.md](CHANGELOG.md) oraz w zakładce [GitHub Releases](https://github.com/DevLabStudy/dinstall/releases).
+Pełna lista zmian znajduje się w pliku [CHANGELOG.md](CHANGELOG.md) oraz w zakładce [GitHub Releases](https://github.com/DevLabStudy/dinstall-cli/releases).
 
 ## Podgląd GUI
 
@@ -71,7 +71,7 @@ pakiet, Enter rozpoczyna instalację, `s` otwiera wyszukiwarkę, `q` wychodzi.
 Wybierz jedną z metod:
 
 1. **AppImage — przenośny plik z kreatorem instalacji.** Pobierz
-   [`dinstall-x86_64.AppImage`](https://github.com/DevLabStudy/dinstall/releases/latest/download/dinstall-x86_64.AppImage),
+   [`dinstall-x86_64.AppImage`](https://github.com/DevLabStudy/dinstall-cli/releases/latest/download/dinstall-x86_64.AppImage),
    nadaj uprawnienie do uruchamiania i kliknij dwukrotnie:
 
    ```bash
@@ -85,7 +85,7 @@ Wybierz jedną z metod:
    utworzenia plików systemowych.
 
 2. **Paczka `.deb` — Debian / Ubuntu / DevLabOS.** Pobierz
-   [`dinstall_amd64.deb`](https://github.com/DevLabStudy/dinstall/releases/latest/download/dinstall_amd64.deb)
+   [`dinstall_amd64.deb`](https://github.com/DevLabStudy/dinstall-cli/releases/latest/download/dinstall_amd64.deb)
    i zainstaluj:
 
    ```bash
@@ -97,7 +97,7 @@ Wybierz jedną z metod:
    umieszcza pliki w `~/.local`:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/DevLabStudy/dinstall/main/install.sh | bash
+   curl -fsSL https://dinstall.devlabstudy.ovh/install.sh | bash
    ```
 
    Przed uruchomieniem potoku pobierz i przejrzyj skrypt, jeśli chcesz
@@ -109,8 +109,8 @@ Python 3.9+ jest wymagany. Dla GUI zainstaluj również `python3-gi`,
 `gir1.2-gtk-3.0` i `policykit-1`; Rich jest opcjonalny.
 
 ```bash
-git clone https://github.com/DevLabStudy/dinstall.git
-cd dinstall
+git clone https://github.com/DevLabStudy/dinstall-cli.git
+cd dinstall-cli
 python3 dinstall.py
 # albo jawnie:
 python3 dinstall.py --gui

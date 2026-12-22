@@ -152,7 +152,7 @@ class UpdaterTests(unittest.TestCase):
         payload = {
             "tag_name": "v2.1.0",
             "body": "- Nowy system aktualizacji",
-            "html_url": "https://github.com/DevLabStudy/dinstall/releases/tag/v2.1.0",
+            "html_url": "https://github.com/DevLabStudy/dinstall-cli/releases/tag/v2.1.0",
             "assets": [
                 {"name": "dinstall_amd64.deb", "browser_download_url": "https://example.com/deb"},
                 {"name": "SHA256SUMS.txt", "browser_download_url": "https://example.com/sums"},

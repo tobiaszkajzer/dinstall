@@ -3,7 +3,7 @@ Version:        2.1.2
 Release:        1%{?dist}
 Summary:        Lightweight cross-distribution package installer
 License:        LicenseRef-DSAL-MOD-1.0
-URL:            https://github.com/DevLabStudy/dinstall
+URL:            https://github.com/DevLabStudy/dinstall-cli
 Source0:        %{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildRequires:  desktop-file-utils

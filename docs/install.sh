@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPOSITORY="DevLabStudy/dinstall"
+REPOSITORY="DevLabStudy/dinstall-cli"
 TEMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TEMP_DIR"' EXIT
 chmod 755 "$TEMP_DIR"
